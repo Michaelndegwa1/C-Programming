@@ -1,9 +1,17 @@
-// \n is missing
-#include <cs50.h>
 #include <stdio.h>
 
-int main(void)
-{
-    string answer = get_string("What is your name?\n");
-    printf("hello, %s\n", answer);
+int main(){
+
+    int myAge=43;
+    int *ptrAge=&myAge;
+
+    printf("My age is %d\n", myAge);
+    printf("My age is %p\n", &myAge);
+    printf("Pointer to my age is %p\n", ptrAge);
+    printf("Value at pointer is %d\n", *ptrAge);
+
+    return 0;
+
 }
+
+
