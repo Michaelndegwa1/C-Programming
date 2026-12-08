@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+// int main(){
+
+//     int myArray[7] = {10, 20, 30, 40, 50, 100, 200};
+//     int *ptr = myArray;
+
+//     printf("Array elements are:\n");
+//     for(int i = 0; i < 7; i++){
+//         printf("Value at index %d is %d\n", i, *(ptr + i));
+//     }
+
+//     return 0;
+// }
+
+
+int main(){
+    int myNumbers[4] = {10, 20, 30, 40};
+
+    int i;
+
+    for (i=0; i<4; i++){
+        printf("%p \n", myNumbers[i]);
+
+    }
+}
