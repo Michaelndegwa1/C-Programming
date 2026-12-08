@@ -29,7 +29,9 @@
 int main(){
 
     int MyInt;
+    int myNumbers[4]= {10, 20, 30, 40};
 
     //get the memory size of and integer variable
     printf("Memory size of MyInt variable is: %d\n", sizeof(MyInt));
+    printf("Memory size of myNumbers array is: %d\n", sizeof(myNumbers));
 }
