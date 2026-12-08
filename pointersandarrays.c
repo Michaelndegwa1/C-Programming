@@ -28,7 +28,11 @@
 
 
 int main(){
+
+
     int myNumbers[4]= {10, 20, 30, 40};
+    int *ptr = myNumbers;
+    int i;
     //get memory address of the first element in the array
     printf("Address of first element: %p\n", &myNumbers[0]);
 
@@ -40,6 +44,11 @@ int main(){
 
     //get the value of the second element in the array
     printf("Value of second element: %d\n", *(myNumbers + 1));
+
+    for (i = 0; i < 4; i++){
+        printf("Value at index %d is %d\n", i, *(ptr + i));
+
+    }
 
     return 0;
 }
