@@ -26,12 +26,20 @@
 // }
 
 
+
 int main(){
-
-    int MyInt;
     int myNumbers[4]= {10, 20, 30, 40};
+    //get memory address of the first element in the array
+    printf("Address of first element: %p\n", &myNumbers[0]);
 
-    //get the memory size of and integer variable
-    printf("Memory size of MyInt variable is: %d\n", sizeof(MyInt));
-    printf("Memory size of myNumbers array is: %d\n", sizeof(myNumbers));
+    //get memory adress of myNumbers array
+    printf("Address of myNumbers array: %p\n", myNumbers);
+
+    //get the value of the first element in the array
+    printf("Value of first element: %d\n", *myNumbers);
+
+    //get the value of the second element in the array
+    printf("Value of second element: %d\n", *(myNumbers + 1));
+
+    return 0;
 }
