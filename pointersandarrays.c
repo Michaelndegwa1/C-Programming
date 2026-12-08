@@ -14,13 +14,22 @@
 // }
 
 
+// int main(){
+//     int myNumbers[4] = {10, 20, 30, 40};
+
+//     int i;
+
+//     for (i=0; i<4; i++){
+//         printf("%p \n", myNumbers[i]);
+
+//     } this is a code for printing the address of each element in the array
+// }
+
+
 int main(){
-    int myNumbers[4] = {10, 20, 30, 40};
 
-    int i;
+    int MyInt;
 
-    for (i=0; i<4; i++){
-        printf("%p \n", myNumbers[i]);
-
-    }
+    //get the memory size of and integer variable
+    printf("Memory size of MyInt variable is: %d\n", sizeof(MyInt));
 }
